@@ -68,3 +68,6 @@ How long would/should it take a team of mid-junior developers to become producti
 ### Code Demos
 * [Ember Twiddle](https://ember-twiddle.com/12e68ca01e75c8c49fa53ae68c359fd6?openFiles=templates.application.hbs%2C)
 * [GitHub repository](https://github.com/JenCarrigan/ember)
+
+## Operating Instructions
+See [README.md](https://github.com/JenCarrigan/ember/blob/master/README.md)
