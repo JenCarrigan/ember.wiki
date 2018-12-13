@@ -6,7 +6,7 @@
 ### Research Conducted By: Jen Carrigan, Emery Parks
 
 ### Overall Score and Comments
-#### Score (Out of 10): 7
+#### Score (7 of 10):
 #### General Comments
 Front end only, quite learnable if you already know another JS framework but if you don't know another framework will be difficult. Not very efficient because of the multiple native features i.e. testing built in, relies on Handlebars JS. 
 #### Pros
