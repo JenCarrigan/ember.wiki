@@ -28,10 +28,4 @@ framework
 docs
 examples/tutorials
 ## Operating Instructions
-If someone were to download your repo (above), what steps do they need to take to run the application
-
-### npm start
-Endpoint: /foo/bar/
-Returns a JSON object with abc in it.
-Endpoint: /bing/zing/
-Returns a JSON object with xyz in it.
+See [README.md](https://github.com/JenCarrigan/ember/blob/master/README.md)
