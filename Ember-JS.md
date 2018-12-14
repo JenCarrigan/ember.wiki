@@ -6,18 +6,18 @@
 ### Research Conducted By: Jen Carrigan, Emery Parks
 
 ### Overall Score and Comments
-#### Score (7 of 10):
+#### Score (8 of 10):
 #### General Comments
-Front end only, quite learnable if you already know another JS framework but if you don't know another framework will be difficult. Not very efficient because of the multiple native features i.e. testing built in, relies on Handlebars JS. 
+Ember is a JavaScript front-end framework designed to help you build websites with rich and complex user interactions. It does so by providing developers both with many features that are essential to manage complexity in modern web applications, as well as an integrated development toolkit that enables rapid iteration.
+
 #### Pros
 * Many large and proven brands use Ember, view the list [here](https://emberjs.com/ember-users/)  
-* Really good docs
-* Testing built in
+* Really great docs
+* Ember CLI provides easy setup for so many built in modules such as the chat app
 * Good provided file structure, i.e. it gives you components folders, etc.
 
 #### Cons
-* Heavy weight
-* Too big for small things, i.e. don't use for mobile apps.
+* Too big for small things, i.e. not ideal for mobile apps.
 * No recent significant updates, dying community. 
 
 ### Ratings and Reviews
@@ -47,16 +47,16 @@ How long would/should it take a team of mid-junior developers to become producti
 
 #### Community Support and Adoption levels
 ##### How popular is this framework? 
-* Seemingly it is quite popular but in a legacy sort of sense.
+* Seemingly it is quite popular amongst many large companies.
 
 ##### What big companies are running on it? 
 * Microsoft, LinkedIn, Heroku, Netflix, TED, view a longer list [here](https://emberjs.com/ember-users/) 
 
 ##### How is it "seen" in the general JS community?  
-* People are like meh... about it...
+* People seem to like it but it's definitely not the current hot item.
 
 ##### Is there an active community of developers supporting and growing it?
-* As far as we could tell their were people using it but the feel was it's more commonly used for legacy applications
+* As far as we could tell their were people using it and the community is supporting it nicely.
 
 ### Links and Resources
 * [Ember homepage](https://www.emberjs.com/)
