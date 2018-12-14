@@ -8,7 +8,9 @@
 ### Overall Score and Comments
 #### Score (8 of 10):
 #### General Comments
-Ember is a JavaScript front-end framework designed to help you build websites with rich and complex user interactions. It does so by providing developers both with many features that are essential to manage complexity in modern web applications, as well as an integrated development toolkit that enables rapid iteration.
+* Ember is a JavaScript front-end framework designed to help you build websites with rich and complex user interactions. It does so by providing developers both with many features that are essential to manage complexity in modern web applications, as well as an integrated development toolkit that enables rapid iteration.
+
+* Ember developers have great options for how they handle data from back end APIs. Ember itself works with any type of back end: REST, JSON API, GraphQL, or anything else.
 
 #### Pros
 * Many large and proven brands use Ember, view the list [here](https://emberjs.com/ember-users/)  
@@ -48,6 +50,7 @@ How long would/should it take a team of mid-junior developers to become producti
 #### Community Support and Adoption levels
 ##### How popular is this framework? 
 * Seemingly it is quite popular amongst many large companies.
+* [Trends](https://trends.google.com/trends/explore?q=ember%20js&geo=US)
 
 ##### What big companies are running on it? 
 * Microsoft, LinkedIn, Heroku, Netflix, TED, view a longer list [here](https://emberjs.com/ember-users/) 
