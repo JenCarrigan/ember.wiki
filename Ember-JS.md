@@ -51,7 +51,7 @@ How long would/should it take a team of mid-junior developers to become producti
 ##### How popular is this framework? 
 * Yehuda Katz initially released Ember on 12/11/2011
 * Seemingly it is quite popular amongst many large companies.
-* [Trends](https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=%2Fm%2F0s8wr70,React.js,Angular.JS)
+* [Trends](https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=%2Fm%2F0s8wr70,%2Fm%2F012l1vxv,%2Fg%2F11c6w0ddw9)
 
 ##### What big companies are running on it? 
 * Microsoft, LinkedIn, Heroku, Netflix, TED, view a longer list [here](https://emberjs.com/ember-users/) 
